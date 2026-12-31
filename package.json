@@ -1,0 +1,11 @@
+{
+  "name": "mcp-doctor-local",
+  "version": "0.1.0",
+  "description": "Dependency-free local diagnostics for MCP stdio servers",
+  "private": true,
+  "type": "module",
+  "bin": {"mcp-doctor": "./src/cli.mjs"},
+  "scripts": {"test": "node --test test/doctor.test.mjs"},
+  "engines": {"node": ">=20"},
+  "license": "MIT"
+}
